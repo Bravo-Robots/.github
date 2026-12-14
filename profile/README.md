@@ -27,22 +27,13 @@ Talleres, cursos y hackathons para que tu equipo domine la robótica física y l
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Bravo-Robots/.github/main/profile/lab-banner.svg" alt="IA & Robotics Lab Bilbao. Del algoritmo al robot real." width="100%">
+<a href="https://bravorobots.com/labs/ia-robotics-lab-bilbao"><img src="https://raw.githubusercontent.com/Bravo-Robots/.github/main/profile/lab-banner.svg" alt="IA & Robotics Lab Bilbao. Del algoritmo al robot real." width="100%"></a>
 
 <br>
 
-En La Perrera, en Basurto, investigamos inteligencia artificial y robótica con sistemas reales, plataformas NVIDIA y ROS 2 en cada proyecto.
+Habilitamos laboratorios de IA y robótica como este para universidades, centros educativos, empresas e instituciones. Elegimos los robots, preparamos el espacio, formamos a tu equipo y te acompañamos desde el primer día.
 
-Trabajamos con estudiantes de Ingeniería Electrónica, Física y Matemáticas en proyectos de fin de grado e investigación:
-
-- Detección de defectos con imágenes sintéticas
-- Navegación avanzada y optimización de rutas
-- Interfaces humano-robot con IA generativa
-- Sistemas de diálogo basados en transformers
-
-Con la colaboración de UPV/EHU, BAIC, el Ayuntamiento de Bilbao y Camp Tecnológico. Abierto a estudiantes, jóvenes y entidades.
-
-[Conoce el lab](https://bravorobots.com/labs/ia-robotics-lab-bilbao)
+[Conoce el IA & Robotics Lab Bilbao](https://bravorobots.com/labs/ia-robotics-lab-bilbao) · [Crea tu lab](https://bravorobots.com/labs/crea-tu-lab)
 
 <br>
 
