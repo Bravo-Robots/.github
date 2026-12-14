@@ -1,10 +1,8 @@
+<img src="https://raw.githubusercontent.com/Bravo-Robots/.github/main/profile/banner.svg" alt="Bravo Robots. Robótica avanzada. Lista para usar." width="100%">
+
+<br>
+
 <div align="center">
-
-<img src="https://github.com/Bravo-Robots.png" alt="Bravo Robots" width="120">
-
-# Bravo Robots
-
-### Robótica avanzada. Lista para usar.
 
 Distribuimos e integramos los robots más avanzados del mundo,<br>
 para que empresas, universidades y centros de investigación<br>
@@ -29,9 +27,10 @@ Talleres, cursos y hackathons para que tu equipo domine la robótica física y l
 
 <br>
 
-## IA & Robotics Lab Bilbao
+<img src="https://raw.githubusercontent.com/Bravo-Robots/.github/main/profile/lab-banner.svg" alt="IA & Robotics Lab Bilbao. Del algoritmo al robot real." width="100%">
 
-**Del algoritmo al robot real.**
+<br>
+
 En La Perrera, en Basurto, investigamos inteligencia artificial y robótica con sistemas reales, plataformas NVIDIA y ROS 2 en cada proyecto.
 
 Trabajamos con estudiantes de Ingeniería Electrónica, Física y Matemáticas en proyectos de fin de grado e investigación:
