@@ -27,6 +27,101 @@ Talleres, cursos y hackathons para que tu equipo domine la robótica física y l
 
 <br>
 
+## Nuestros robots
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Unitree
+
+Humanoides y robots cuadrúpedos.<br>
+<sub>G1 · H1 · R1 · Go2 · A2 · AS2</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/unitree)
+
+</td>
+<td width="50%" valign="top">
+
+### Pollen Robotics
+
+Robots abiertos, pensados para aprender y crear.<br>
+<sub>Reachy Mini · Microduck</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/pollen-robotics/reachy-mini)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Franka Robotics
+
+Brazo robótico para investigación e IA.<br>
+<sub>Franka Research 3</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/franka/fr3)
+
+</td>
+<td width="50%" valign="top">
+
+### Agile Robots
+
+Brazos robóticos de alta precisión.<br>
+<sub>Diana 7 · Thor Series</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/agile)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Dobot
+
+Brazos de escritorio, colaborativos y SCARA.<br>
+<sub>CRA · Nova · MG400 · M1 Pro</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/dobot)
+
+</td>
+<td width="50%" valign="top">
+
+### UBTECH
+
+Humanoides y robots para comercio, salud y logística.<br>
+<sub>Humanoides · Comercial · Healthcare · Logística</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/ubtech)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### WowRobo
+
+Hardware abierto para LeRobot.<br>
+<sub>SO-101 · XLeRobot · LeKiwi · OpenArm · Amazing Hand</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/wowrobo)
+
+</td>
+<td width="50%" valign="top">
+
+### ROCHU
+
+Módulos para robótica: pinzas, controladores y kits.<br>
+<sub>Gripper · Beak · Finger Suit · Development Kit</sub>
+
+[Ver en bravorobots.com](https://bravorobots.com/marcas/rochu)
+
+</td>
+</tr>
+</table>
+
+<br>
+
 ## Por qué Bravo Robots
 
 - **Sencillo.** Un solo interlocutor, de la elección a la puesta en marcha.
@@ -44,7 +139,7 @@ Somos socios de ÁNIMA, la Asociación Española de Robótica Humanoide e IA Fí
 ## Contacto
 
 **Basauri, Bizkaia, España**<br>
-[bravorobots.com](https://bravorobots.com)
+[info@bravorobots.com](mailto:info@bravorobots.com) · [bravorobots.com](https://bravorobots.com)
 
 <br>
 
