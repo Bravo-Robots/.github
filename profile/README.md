@@ -37,6 +37,22 @@ Habilitamos laboratorios de IA y robótica como este para universidades, centros
 
 <br>
 
+## Últimos proyectos
+
+<img src="https://raw.githubusercontent.com/Bravo-Robots/.github/main/profile/projects-slider.svg" alt="Últimos proyectos de Bravo Robots" width="100%">
+
+<p align="center">
+<a href="https://github.com/Bravo-Robots/mapeo-3d-semantico-y-seguimiento-de-objetos-rgbd-multivista"><b>Mapeo 3D semántico</b></a> <sub>Seguimiento de objetos con RGB-D multivista</sub><br>
+<a href="https://github.com/Bravo-Robots/g10-sam2-pick-and-place-mujoco"><b>Pick and place con SAM 2.1</b></a> <sub>MuJoCo, SO-101 y OpenArm v2</sub><br>
+<a href="https://github.com/Bravo-Robots/g15-so101-teleoperacion-gestual-agarre-deposito"><b>SO-101 por gestos</b></a> <sub>Agarre y depósito teleoperado</sub><br>
+<a href="https://github.com/Bravo-Robots/microduck_rl-rayuela"><b>Microduck y la rayuela</b></a> <sub>Aprendizaje por refuerzo con ROS 2</sub><br>
+<a href="https://github.com/Bravo-Robots/taller-microduck"><b>Taller Microduck</b></a> <sub>RL en MuJoCo, sin GPU</sub><br>
+<a href="https://github.com/Bravo-Robots/microduck-indoor-object-search-rl"><b>Búsqueda de objetos</b></a> <sub>PPO, ONNX y benchmarks</sub><br>
+<a href="https://github.com/Bravo-Robots/astro-reachy"><b>Astro Reachy</b></a> <sub>El Sistema Solar en Reachy Mini</sub>
+</p>
+
+<p align="center"><a href="https://github.com/orgs/Bravo-Robots/repositories">Ver todos los repositorios</a></p>
+
 ## Nuestros robots
 
 <table>
