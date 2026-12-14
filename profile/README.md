@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://github.com/Bravo-Robots.png" alt="Bravo Robots" width="120">
+
 # Bravo Robots
 
 ### Robótica avanzada. Lista para usar.
@@ -24,6 +26,24 @@ Del primer prototipo al despliegue. Hardware, software e inteligencia artificial
 
 **Formación.**
 Talleres, cursos y hackathons para que tu equipo domine la robótica física y la IA.
+
+<br>
+
+## IA & Robotics Lab Bilbao
+
+**Del algoritmo al robot real.**
+En La Perrera, en Basurto, investigamos inteligencia artificial y robótica con sistemas reales, plataformas NVIDIA y ROS 2 en cada proyecto.
+
+Trabajamos con estudiantes de Ingeniería Electrónica, Física y Matemáticas en proyectos de fin de grado e investigación:
+
+- Detección de defectos con imágenes sintéticas
+- Navegación avanzada y optimización de rutas
+- Interfaces humano-robot con IA generativa
+- Sistemas de diálogo basados en transformers
+
+Con la colaboración de UPV/EHU, BAIC, el Ayuntamiento de Bilbao y Camp Tecnológico. Abierto a estudiantes, jóvenes y entidades.
+
+[Conoce el lab](https://bravorobots.com/labs/ia-robotics-lab-bilbao)
 
 <br>
 
